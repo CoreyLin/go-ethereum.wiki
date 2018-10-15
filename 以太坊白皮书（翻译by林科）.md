@@ -521,4 +521,6 @@ _尽管线性货币发行，就像比特币一样随着时间的推移，供应�
 
 有关白皮书的历史，请参阅https://github.com/ethereum/wiki/blob/old-before-deleting-all-files-go-to-wiki-wiki-instead/old-whitepaper-for-historical-reference.md#historical-sources-of-the-white-paper
 
+注：此中文翻译文档是基于以太坊白皮书2018/8/22的版本6e97c9c翻译的。
+
 翻译by林科（Corey Lin），转载请注明出处。如感兴趣，请关注微信公众号“Corey区块链技术分享”。
