@@ -1,5 +1,7 @@
 # 一个下一代智能合约和去中心化应用平台
 
+> 如想了解更多内容，请关注微信公众号“Corey区块链技术分享”。
+
 2009年中本聪发明的比特币经常被誉为金钱和货币的激进发展，作为数字资产的第一个例子，它同时没有人支持或者[内在价值](http://bitcoinmagazine.com/8640/an-exploration-of-intrinsic-value-what-it-is-why-bitcoin-doesnt-have-it-and-why-bitcoin-does-have-it/)，也没有中心化的发行人或控制人。然而，可以说更重要的比特币实验的另一部分是作为分布式共识工具的底层区块链技术，并且人们的注意力正在迅速开始转向比特币的这个方面。区块链技术的常用可供选择的应用包括使用区块链数字资产来表示自定义货币和金融工具（[彩色硬币](https://docs.google.com/a/buterin.com/document/d/1AnkP_cVZTCMLIzw4DvsW6M8Q2JC0lIzrTLuoWu2z1BE/edit)），底层物理设备的所有权（[智能财产](https://en.bitcoin.it/wiki/Smart_Property)），不可替代的资产，如域名（[域名币](http://namecoin.org)），以及更复杂的应用程序，涉及让数字资产由实现任意规则的代码（[智能合约](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/idea.html)）或甚至基于区块链的[去中心化自治组织](http://bitcoinmagazine.com/7050/bootstrapping-a-decentralized-autonomous-corporation-part-i/)（DAO）直接控制。以太坊打算提供的是一个内置完全成熟的图灵完整编程语言的区块链，可用于创建“合约”，“合约”可用于编码任意状态转换函数，允许用户创建上面提到的任何系统，以及我们还没有想到的许多其他东西，只需通过在几行代码中编写逻辑。
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -523,4 +525,4 @@ _尽管线性货币发行，就像比特币一样随着时间的推移，供应�
 
 注：此中文翻译文档是基于以太坊白皮书2018/8/22的版本6e97c9c翻译的。
 
-翻译by林科（Corey Lin），转载请注明出处。如感兴趣，请关注微信公众号“Corey区块链技术分享”。
+翻译by林科（Corey Lin），转载请注明出处。如想了解更多内容，请关注微信公众号“Corey区块链技术分享”。
